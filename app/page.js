@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function HomePage() {
   return (
     <>
@@ -80,11 +82,12 @@ export default function HomePage() {
               </figure>
             </li>
             <li>
-              <figure>
-                <div className="product-photo croaker" role="img" aria-label="민어조기 상품 사진">
-                </div>
-                <figcaption>민어조기</figcaption>
-              </figure>
+              <Link href="/products/croaker" className="product-detail-link" aria-label="민어조기 상세 안내 보기">
+                <figure>
+                  <div className="product-photo croaker" aria-hidden="true" />
+                  <figcaption>민어조기</figcaption>
+                </figure>
+              </Link>
             </li>
           </ul>
           <a className="button" href="#store">구매 채널 안내</a>

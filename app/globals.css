@@ -62,3 +62,34 @@ footer{padding:22px;text-align:center;font-size:.875rem;background:var(--navy);c
 .products figcaption{padding:10px 8px 14px;text-align:center;font-size:1.125rem;font-weight:700}
 @media(max-width:420px){.products{gap:8px}
 .products figcaption{font-size:.95rem}}
+
+.product-detail-link {
+  display: block;
+  border-radius: 12px;
+}
+.product-detail-link:hover figcaption,
+.product-detail-link:focus-visible figcaption {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.product-detail {
+  width: min(100% - 32px, 860px);
+  margin: 0 auto;
+  padding: 28px 0 44px;
+}
+.product-detail-back {
+  display: inline-block;
+  margin-bottom: 18px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.product-detail h1 {
+  margin-bottom: 20px;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+}
+.product-detail-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 24px;
+}
