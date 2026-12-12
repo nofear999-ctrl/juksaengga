@@ -1,3 +1,4 @@
+import RecommendedProducts from "./recommended-products";
 import Link from "next/link";
 
 export default function HomePage() {
@@ -92,6 +93,7 @@ export default function HomePage() {
           </ul>
           <a className="button" href="#store">구매 채널 안내</a>
         </section>
+        <RecommendedProducts />
         <div className="channels">
           <section className="section" aria-labelledby="channels-title">
             <h2 id="channels-title">온라인 구매·라이브 방송</h2>
