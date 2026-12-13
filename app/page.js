@@ -7,7 +7,7 @@ export default function HomePage() {
       <div className="notice">네이버 스마트스토어 · 그립 라이브 · 틱톡 라이브</div>
       <header>
         <a className="brand" href="#" aria-label="죽은척하는생선가게 홈">
-          <img src="/storefront-lettering-source.png" alt="죽은척하는생선가게" width="750" height="600" />
+          <img src="/storefront-sign.jpg" alt="죽은척하는 생선가게" width="355" height="113" />
         </a>
         <nav aria-label="주 메뉴">
           <a href="#story">죽생가 이야기</a>
