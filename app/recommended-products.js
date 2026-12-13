@@ -1,13 +1,13 @@
 import styles from "./recommended-products.module.css";
 
 const products = [
-  { name: "갈치", photo: "hairtail.jpg" },
+  { name: "갈치", photo: "hairtail-card.webp" },
   { name: "가자미", photo: "flounder.jpg" },
   { name: "삼치" },
   { name: "서대", photo: "tongue-sole.jpg" },
-  { name: "임연수", photo: "atka-mackerel.jpg" },
+  { name: "임연수", photo: "atka-mackerel-card.webp" },
   { name: "동태", photo: "frozen-pollock.jpg" },
-  { name: "명태포" },
+  { name: "명태포", photo: "dried-pollock-card.webp" },
   { name: "오징어", photo: "squid.png" },
   { name: "한치" },
   { name: "새우" },
